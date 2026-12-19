@@ -78,5 +78,15 @@
     "video": "https://medal.tv/games/geometry-dash/clips/1BM5wxMb8KatmlCo06o?invite=cr-MSxvaHYsNzUwNDgwNDIz",
     "thumbnail": "Thumbnail/cryingheart.png", 
     "victors": ["MrBazooka"] 
+  },
+  { 
+    "name": "Ara",
+    "points": 37, 
+    "creator": "MrBazooka",
+    "verifier": "MrBazooka", 
+    "id": "154242228", 
+    "video": "https://medal.tv/games/geometry-dash/clips/1BMhSJdsrsqY9rBi5-G?invite=cr-MSw4ZGcsMzc5MDEwMTE2",
+    "thumbnail": "Thumbnail/ara.png", 
+    "victors": [""] 
   }
 ]
