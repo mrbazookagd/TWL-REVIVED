@@ -59,7 +59,7 @@
     "thumbnail": "Thumbnail/findme.png", 
     "victors": ["MrBazooka","ZizoGMD"] 
   },
-    { 
+  { 
     "name": "whole wheat bread but invisible",
     "points": 30, 
     "creator": "sevehweveh",
@@ -68,5 +68,15 @@
     "video": "gDm5pjWZmiU",
     "thumbnail": "Thumbnail/wholeweatbreadinvis.png", 
     "victors": ["MrBazooka"] 
+  },
+  { 
+    "name": "Crying Heart",
+    "points": 13, 
+    "creator": "ZizoGMD",
+    "verifier": "ZizoGMD", 
+    "id": "147436995", 
+    "video": "https://medal.tv/games/geometry-dash/clips/1BM5wxMb8KatmlCo06o?invite=cr-MSxvaHYsNzUwNDgwNDIz",
+    "thumbnail": "Thumbnail/wholeweatbreadinvis.png", 
+    "victors": [""] 
   }
 ]
